@@ -16,3 +16,4 @@ Dodijeljena tema: "Aplikacija za upravljanje hotelom".
 13. Da li imate neke preferencije za dizajn, tipa boja i sl?
 14. Ukoliko je aplikacija namijenjena za sve uposlene, da li svi imaju sve opcije, ili postoje neke restrikcije?
 15. Da li hotel pruza mogucnosti jos nekih usluga a koje nisu navedene do sada u pitanjima? Ako da, koje su to usluge?
+16. Ukoliko imate nekih posebnih zelja a nisu obuhvacene pitanjima, molimo da nam javite.
